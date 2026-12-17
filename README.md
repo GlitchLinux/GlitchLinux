@@ -7,7 +7,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=170&section=header&color=0:0d1117,50:00ff88,100:1a1aff&text=Glitch%20Linux&fontColor=ffffff&fontSize=46&animation=fadeIn&fontAlignY=36&desc=Boot%20%E2%80%A2%20Deploy%20%E2%80%A2%20Maintain%20%E2%80%A2%20Recover&descAlignY=58&descSize=16" width="100%" alt="Glitch Linux"/>
 
-<img src="assets/glitch-splash.gif" width="420" alt="Glitch Linux splash"/>
+<img src="assets/glitch-gif/convergence.gif" alt="Glitch Linux - convergence"/>
 
 <a href="https://github.com/GlitchLinux">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF88&center=true&vCenter=true&width=650&lines=Debian-based+Linux+distribution;Multiboot+%7C+Netboot+%7C+Live+Systems;GRUB2+%7C+iPXE+%7C+QEMU+%7C+Bash;Free+%26+Open+Source+%5B+%3E_+%5D" alt="Typing SVG"/>
