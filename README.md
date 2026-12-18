@@ -14,7 +14,7 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=GlitchLinux&label=Profile%20Views&color=00c46a&style=for-the-badge" alt="Profile views"/>
+&nbsp;
 
 </div>
 
@@ -112,7 +112,7 @@ Boot live systems, installers and rescue tools over the network - no USB require
 
 <div align="center">
 
-![Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FGlitchLinux&query=public_repos&label=Public%20Repos&style=for-the-badge&color=00c46a&labelColor=0d1117&logo=github&logoColor=white) ![Followers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FGlitchLinux&query=followers&label=Followers&style=for-the-badge&color=1a1aff&labelColor=0d1117&logo=github&logoColor=white)
+![Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FGlitchLinux&query=public_repos&label=Public%20Repos&style=for-the-badge&color=00c46a&labelColor=0d1117&logo=github&logoColor=white) ![Followers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FGlitchLinux&query=followers&label=Followers&style=for-the-badge&color=1a1aff&labelColor=0d1117&logo=github&logoColor=white) <img src="https://komarev.com/ghpvc/?username=GlitchLinux&label=Profile%20Views&color=00c46a&style=for-the-badge" alt="Profile views"/>
 
 <br/><br/>
 
