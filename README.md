@@ -153,8 +153,7 @@ Boot live systems, installers and rescue tools over the network - no USB require
 If Glitch Linux has saved you time or rescued a system, consider buying a coffee.<br/>
 It keeps the servers online and the suite free for everyone.
 
-<!-- TODO: replace BMC_USERNAME with your Buy Me a Coffee username -->
-<a href="https://www.buymeacoffee.com/BMC_USERNAME"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" alt="Buy Me A Coffee"/></a>
+<a href="https://buymeacoffee.com/glitchlinux"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" alt="Buy Me A Coffee"/></a>
 
 <sub>⭐ A star on any repo helps too!</sub>
 
