@@ -9,7 +9,7 @@
 <img src="assets/glitch-gif/glitch-cycle.gif" alt="Glitch Linux"/>
 
 <a href="https://github.com/GlitchLinux">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF88&center=true&vCenter=true&width=650&lines=Debian-based+Linux+distribution;Multiboot+%7C+Netboot+%7C+Live+Systems;GRUB2+%7C+iPXE+%7C+QEMU+%7C+Bash;Free+%26+Open+Source+%5B+%3E_+%5D" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF88&center=true&vCenter=true&width=650&lines=Debian-based+Linux+distribution;Multiboot+%7C+Netboot+%7C+Live+Systems;GRUB2+%7C+iPXE+%7C+QEMU+%7C+Bash;Free+%26+Open+Source+%5B+%3E_+%5D;%24+sudo+apt+install+glitch;root%40glitch%3A%7E%23+.%2Fboot+--everything" alt="Typing SVG"/>
 </a>
 
 <br/>
