@@ -63,13 +63,35 @@ read -n1 -s -p "[ >_ ] press any key to boot..."
 
 <div align="center">
 
-<a href="https://github.com/GlitchLinux/Gdisk"><img src="assets/gdisk-banner.png" width="520" alt="Gdisk"/></a>
+<br/>
+
+<a href="https://github.com/GlitchLinux/Gdisk"><img src="assets/gdisk-banner.png" width="560" alt="Gdisk"/></a>
+
+<br/>
 
 **G**rub2 - **D**evice - **I**mage - **S**ystem - **K**it
 
-<img src="assets/gdisk-iso.png" width="96" title="ISO"/> <img src="assets/gdisk-lin.png" width="96" title="Linux"/> <img src="assets/gdisk-usb.png" width="96" title="USB"/> <img src="assets/gdisk-vhd.png" width="96" title="VHD"/> <img src="assets/gdisk-win.png" width="96" title="Windows"/>
+<br/>
 
-<sub>ISO • Linux • USB • VHD • Windows - one drive, every system</sub>
+<table>
+<tr>
+<td align="center" width="132"><img src="assets/gdisk-iso.png" width="96" alt="ISO"/><br/><sub><b>ISO</b></sub></td>
+<td align="center" width="132"><img src="assets/gdisk-lin.png" width="96" alt="Linux"/><br/><sub><b>Linux</b></sub></td>
+<td align="center" width="132"><img src="assets/gdisk-usb.png" width="96" alt="USB"/><br/><sub><b>USB</b></sub></td>
+<td align="center" width="132"><img src="assets/gdisk-vhd.png" width="96" alt="VHD"/><br/><sub><b>VHD</b></sub></td>
+<td align="center" width="132"><img src="assets/gdisk-win.png" width="96" alt="Windows"/><br/><sub><b>Windows</b></sub></td>
+</tr>
+</table>
+
+<sub>One drive, every system</sub>
+
+<br/>
+
+<a href="https://github.com/GlitchLinux/Gdisk"><img src="assets/gdisk-rainbow.gif" width="700" alt="Gdisk v3.2"/></a>
+
+<br/>
+
+[![Gdisk](https://img.shields.io/badge/GitHub-Gdisk-FF6B35?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=FF6B35)](https://github.com/GlitchLinux/Gdisk)
 
 </div>
 
