@@ -7,7 +7,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=170&section=header&color=0:0d1117,50:00ff88,100:1a1aff&text=Glitch%20Linux&fontColor=ffffff&fontSize=46&animation=fadeIn&fontAlignY=36&desc=Boot%20%E2%80%A2%20Deploy%20%E2%80%A2%20Maintain%20%E2%80%A2%20Recover&descAlignY=58&descSize=16" width="100%" alt="Glitch Linux"/>
 
-<img src="assets/glitch-gif/convergence.gif" alt="Glitch Linux - convergence"/>
+<img src="assets/glitch-gif/convergence-crop.gif" alt="Glitch Linux - convergence"/>
 
 <a href="https://github.com/GlitchLinux">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF88&center=true&vCenter=true&width=650&lines=Debian-based+Linux+distribution;Multiboot+%7C+Netboot+%7C+Live+Systems;GRUB2+%7C+iPXE+%7C+QEMU+%7C+Bash;Free+%26+Open+Source+%5B+%3E_+%5D" alt="Typing SVG"/>
@@ -21,7 +21,7 @@
 
 ---
 
-## 👾 About
+##  About
 
 ```bash
 #!/bin/bash
@@ -33,7 +33,7 @@ base="Debian"
 focus=("privacy" "anonymity" "system freedom")
 covers=("booting" "deploying" "installing" "maintaining" "recovering")
 maintainer="Marcus aka Mr. glitch"
-location="Sweden 🇸🇪"
+location="Sweden "
 web="https://glitchlinux.com"
 
 echo "Welcome to $project - tools you can rely on when it matters."
@@ -41,16 +41,16 @@ echo "No bloat. No lock-in. No paywalls."
 read -n1 -s -p "[ >_ ] press any key to boot..."
 ```
 
-- 🐧 **Glitch Linux** - a lean Debian-based distro with its own installer, theming and apt repository
-- 💾 **Gdisk** - GRUB2 multiboot kit for ISO, IMG, VHD and WIM images from a single USB drive
-- 🌐 **iPXE MultiBoot** - boot live systems and installers straight over the internet
-- 🖥️ **QEMU tooling** - spin up VMs in seconds on Linux and Windows
-- 🧰 **Toolkit** - a growing collection of CLI and GUI utilities for everyday sysadmin work
-- 🔒 Self-hosted on our own hardware: mirrors, netboot server and apt repo
+-  **Glitch Linux** - a lean Debian-based distro with its own installer, theming and apt repository
+-  **Gdisk** - GRUB2 multiboot kit for ISO, IMG, VHD and WIM images from a single USB drive
+-  **iPXE MultiBoot** - boot live systems and installers straight over the internet
+-  **QEMU tooling** - spin up VMs in seconds on Linux and Windows
+-  **Toolkit** - a growing collection of CLI and GUI utilities for everyday sysadmin work
+-  Self-hosted on our own hardware: mirrors, netboot server and apt repo
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 <div align="center">
 
