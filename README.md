@@ -6,7 +6,6 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=170&section=header&color=0:0d1117,50:00ff88,100:1a1aff&text=Glitch%20Linux&fontColor=ffffff&fontSize=46&animation=fadeIn&fontAlignY=36&desc=Boot%20%E2%80%A2%20Deploy%20%E2%80%A2%20Maintain%20%E2%80%A2%20Recover&descAlignY=58&descSize=16" width="100%" alt="Glitch Linux"/>
-
 <img src="assets/glitch-gif/convergence-crop.gif" alt="Glitch Linux - convergence"/>
 
 <a href="https://github.com/GlitchLinux">
@@ -64,11 +63,11 @@ read -n1 -s -p "[ >_ ] press any key to boot..."
 
 <div align="center">
 
-<a href="https://github.com/GlitchLinux/Gdisk"><img src="assets/gdisk-banner.png" width="460" alt="Gdisk"/></a>
+<a href="https://github.com/GlitchLinux/Gdisk"><img src="assets/gdisk-banner.png" width="520" alt="Gdisk"/></a>
 
 **G**rub2 - **D**evice - **I**mage - **S**ystem - **K**it
 
-<img src="assets/gdisk-iso.png" width="80" title="ISO"/> <img src="assets/gdisk-linux.png" width="80" title="Linux"/> <img src="assets/gdisk-usb.png" width="80" title="USB"/> <img src="assets/gdisk-vhd.png" width="80" title="VHD"/> <img src="assets/gdisk-win.png" width="80" title="Windows"/>
+<img src="assets/gdisk-iso.png" width="96" title="ISO"/> <img src="assets/gdisk-lin.png" width="96" title="Linux"/> <img src="assets/gdisk-usb.png" width="96" title="USB"/> <img src="assets/gdisk-vhd.png" width="96" title="VHD"/> <img src="assets/gdisk-win.png" width="96" title="Windows"/>
 
 <sub>ISO • Linux • USB • VHD • Windows - one drive, every system</sub>
 
@@ -80,7 +79,7 @@ read -n1 -s -p "[ >_ ] press any key to boot..."
 
 <div align="center">
 
-<a href="https://glitchlinux.wtf/ipxe/"><img src="assets/ipxe.png" width="190" alt="iPXE MultiBoot"/></a>
+<a href="https://glitchlinux.wtf/ipxe/"><img src="assets/ipxe.png" width="300" alt="iPXE MultiBoot"/></a>
 
 Boot live systems, installers and rescue tools over the network - no USB required.
 
